@@ -1,6 +1,6 @@
 {
   "name": "@ibm-cloud/secrets-manager",
-  "version": "2.1.11",
+  "version": "2.1.12",
   "description": "Client library for IBM Cloud Secrets Manager",
   "repository": {
     "type": "git",
