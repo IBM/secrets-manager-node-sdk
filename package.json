@@ -65,8 +65,8 @@
     "typescript": "^5.4.5"
   },
   "overrides": {
-    "js-yaml": "^4.3.2",
-    "glob": "^14.0.9",
+    "js-yaml": "^4.3.3",
+    "glob": "^15.0.14",
     "tar": "^8.1.5",
     "undici": "^8.14.1",
     "ip-address": "^10.7.7",
